@@ -1,0 +1,10 @@
+{
+
+    "existingUser": "test6@yopmail.com",
+    "user": "test",
+    "password": "test",
+    "emptyUser":"",
+    "emptyPassword":"",
+    "incorrectPassword":"tes"
+  
+}
